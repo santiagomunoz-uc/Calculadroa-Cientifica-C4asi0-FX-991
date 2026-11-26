@@ -5,6 +5,7 @@
 # ---- Binarios compilados -------------------------------------------
 # El .exe se publica en Releases, no en el código fuente.
 *.exe
+!descarga/Calc991.exe
 *.dll
 *.pdb
 *.mdb

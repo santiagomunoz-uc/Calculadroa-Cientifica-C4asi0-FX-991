@@ -34,7 +34,11 @@ Calculadora científica para Windows inspirada en la distribución de teclas de 
 
 ## Uso
 
-Descarga `Calc991.exe` desde [Releases](../../releases) o compílalo tú mismo, y ábrelo.
+**[⬇ Descargar Calc991.exe](https://github.com/santiagomunoz-uc/Calculadroa-Cientifica-C4asi0-FX-991/raw/main/descarga/Calc991.exe)** (≈110 KB)
+
+Ábrelo con doble clic: no se instala ni hay que compilar nada. Funciona en Windows 10 y 11, que ya traen .NET Framework 4.
+
+Como el .exe no está firmado, Windows SmartScreen puede mostrar un aviso. Elige **Más información → Ejecutar de todas formas**.
 
 Atajos de teclado:
 
